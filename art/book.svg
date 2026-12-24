@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 574" preserveAspectRatio="none">
+ <defs>
+  <linearGradient id="paper"><stop stop-color="#f8eddd"/><stop offset=".009" stop-color="#fffbf1"/><stop offset=".41" stop-color="#fffdf6"/><stop offset=".486" stop-color="#f6eddf"/><stop offset=".499" stop-color="#ebddca"/><stop offset=".501" stop-color="#f6eddb"/><stop offset=".546" stop-color="#fffbef"/><stop offset=".87" stop-color="#fffdf7"/><stop offset=".994" stop-color="#fffaf0"/><stop offset="1" stop-color="#f8efde"/></linearGradient>
+  <path id="left" d="M550 29Q454 0 280 7Q145 13 31 19Q21 20 21 28L21 529Q21 539 32 538C214 526 435 511 550 551Z"/>
+  <path id="stack" d="M550 40Q444 1 27 25Q15 26 15 35L15 536Q15 546 25 546Q428 522 550 554Z"/>
+  <g id="leaves" stroke="#987362" stroke-width="1.45" stroke-linejoin="round">
+   <use xlink:href="#stack" transform="translate(-6 8) skewX(.55)" fill="#efd9c0"/>
+   <use xlink:href="#stack" transform="translate(-3 4)" fill="#fffae9"/>
+   <use xlink:href="#stack" fill="#fff0d8"/>
+   <use xlink:href="#left" transform="translate(-2 4)" fill="#fffaeb"/>
+  </g>
+ </defs>
+ <path d="M550 33Q370 2 17 26Q2 26 2 41L2 547Q2 563 21 562Q432 541 530 569Q550 576 570 569Q695 542 1080 562Q1098 562 1098 547L1098 42Q1098 25 1084 25Q731 7 550 33Z" stroke="#341d2a" stroke-width="3" fill="#a42748"/>
+ <use xlink:href="#leaves"/><use xlink:href="#leaves" transform="translate(1100 0) scale(-1 1)"/>
+ <path d="M550 29Q454 0 280 7Q145 13 31 19Q21 20 21 28L21 529Q21 539 32 538C214 526 435 511 550 551C665 511 886 526 1068 538Q1079 539 1079 529L1079 28Q1079 20 1069 19Q955 13 820 7Q646 0 550 29Z" fill="url(#paper)" stroke="#694337" stroke-width="1.8"/>
+ <path d="M550 29V551" stroke="#a07865" stroke-width="1.2" opacity=".62"/>
+</svg>

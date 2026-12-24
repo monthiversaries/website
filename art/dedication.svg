@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 280">
- <defs><path id="heart" fill="#ff5065" stroke-width="4" d="M0 40C-18 23-57-8-38-30Q-18-48 0-21Q21-48 39-27C57-6 19 24 0 40Z"/></defs>
- <g fill="none" stroke="#311f2b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path fill="#fffaf0" d="M44 87L276 76L285 225L52 237Z"/><path d="M47 91L167 175L276 78M56 232L138 155M283 223L195 155"/><use href="#heart" transform="translate(166 165) scale(.68)"/><path d="M92 55L76 39M111 48L108 29M201 49L216 26"/></g>
-</svg>

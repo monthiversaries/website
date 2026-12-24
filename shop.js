@@ -30,7 +30,7 @@ const controls = document.querySelector(".controls");
 let current = 0;
 function showExcerpt(index) {
   current = (index + excerpts.length) % excerpts.length;
-  excerpts.forEach((article, i) => { article.hidden = i !== current; });
+  excerpts.forEach((article, i) => article.setAttribute("aria-hidden", i !== current));
   controls.querySelector("span").textContent = (current + 1) + " / " + excerpts.length;
 }
 const [previous, next] = controls.querySelectorAll("button");

@@ -15,9 +15,10 @@
 <path id="l" d="M2 15C1 10 20 4 26 4Q33 4 33 13L33 83C33 90 40 90 40 95C40 102 29 101 20 101C9 101 0 101 1 95C1 90 8 91 8 82L8 28C8 20 2 21 2 15Z"/>
 <path id="q" d="M18 59C19 46 43 46 41 24C40 12 26 11 25 24C23 45-3 40 1 24C6 0 67-5 70 25C73 54 35 53 35 64C35 74 16 74 18 59ZM27 76C48 75 46 103 27 102C6 102 7 77 27 76Z"/>
 </defs>
-<g transform="translate(6 0) scale(1.18 1.09)">
+<g transform="translate(6 0) scale(1.05 1.09)">
 <use href="#W"/><use href="#h" x="149"/><use href="#y" x="226"/>
 <use href="#w" x="327"/><use href="#a" x="437"/><use href="#i" x="507"/><use href="#t" x="546"/>
+<use href="#a" x="624"/>
 </g>
 <g transform="translate(4 140) scale(1.006 1.08)">
 <use href="#w"/><use href="#h" x="110"/><use href="#o" x="187"/><use href="#l" x="256"/><use href="#e" x="296"/>
